@@ -3,35 +3,406 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mint</title>
-<meta name="description" content="Mint is a vocabulary app for iPhone.">
+<title>Mint: vocabulary app for iPhone with Lock Screen widgets and AI word packs</title>
+<meta name="description" content="Mint is a vocabulary app for iPhone. See new words on your Lock Screen, make AI word packs on any topic, and turn a scanned page or pasted text into flashcards. 14 languages, no ads.">
+<link rel="canonical" href="https://seem17.github.io/mint-site/">
+<meta name="apple-itunes-app" content="app-id=6844423672">
+<meta name="theme-color" content="#3eb489">
+<link rel="icon" type="image/png" sizes="48x48" href="img/icon-48.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mint">
+<meta property="og:url" content="https://seem17.github.io/mint-site/">
+<meta property="og:title" content="Mint: learn words on your iPhone Lock Screen">
+<meta property="og:description" content="Lock Screen widgets, AI word packs on any topic, and flashcards from any page you scan. 14 languages.">
+<meta property="og:image" content="https://seem17.github.io/mint-site/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mint, a vocabulary app for iPhone, with a word on the Lock Screen">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "MobileApplication",
+   "@id": "https://seem17.github.io/mint-site/#app",
+   "name": "Mint: AI Vocabulary Builder",
+   "alternateName": "Mint",
+   "description": "Mint is a vocabulary app for iPhone. See new words on your Lock Screen, make AI word packs on any topic, and turn a scanned page or pasted text into flashcards. 14 languages, no ads.",
+   "url": "https://seem17.github.io/mint-site/",
+   "sameAs": "https://apps.apple.com/app/id6844423672",
+   "downloadUrl": "https://apps.apple.com/app/id6844423672",
+   "image": "https://seem17.github.io/mint-site/img/icon-180.png",
+   "screenshot": [
+    "https://seem17.github.io/mint-site/img/packs.webp",
+    "https://seem17.github.io/mint-site/img/scan-page.webp",
+    "https://seem17.github.io/mint-site/img/scan-review.webp",
+    "https://seem17.github.io/mint-site/img/card.webp"
+   ],
+   "operatingSystem": "iOS 17.0 or later",
+   "applicationCategory": "EducationalApplication",
+   "inLanguage": [
+    "ar",
+    "zh-Hans",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "ja",
+    "ko",
+    "pt",
+    "ru",
+    "es",
+    "tg",
+    "tr",
+    "uz"
+   ],
+   "featureList": [
+    "Lock Screen and Home Screen vocabulary widgets",
+    "AI word packs on any topic, for levels A1 to C2",
+    "Flashcards from a scanned page, a photo or pasted text",
+    "Reviews with growing gaps of 1, 3, 7, 16 and 35 days",
+    "14 languages to learn"
+   ],
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "description": "Free to download. Mint Pro is an optional subscription."
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "SEEM"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://seem17.github.io/mint-site/#site",
+   "url": "https://seem17.github.io/mint-site/",
+   "name": "Mint",
+   "inLanguage": "en",
+   "about": {
+    "@id": "https://seem17.github.io/mint-site/#app"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://seem17.github.io/mint-site/#questions",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is there an iPhone app that shows new words on the Lock Screen?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, Mint does. Its Lock Screen widget shows a word you’re learning with its translation and changes it on the schedule you choose, from every 15 minutes to once a day."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I add a vocabulary widget to my iPhone Lock Screen?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Install Mint and choose your languages. Then touch and hold the Lock Screen until Customize appears, tap the widget area below or above the time, choose Mint and tap Done."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I make flashcards from a photo or a page of a book?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. In Packs, choose Scan a Page, or pick a photo. Tap the words you want, or let Mint choose useful ones for your level. Each card gets a translation and the sentence from your page."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can AI make a vocabulary list on a topic I choose?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Type any topic, such as football or a job interview, and Mint makes a pack of words for it at your level, with translations and example sentences."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which languages can I learn with Mint?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Arabic, Chinese, English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Tajik, Turkish and Uzbek."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I learn English with translations in Tajik or Uzbek?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Choose Tajik or Uzbek as the language you speak and English as the one you’re learning. Scanning works for this too. It’s only unavailable when Tajik or Uzbek is the language you’re learning."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Mint free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Mint is free to download, and the widgets, flashcards, reviews and ready-made packs are free. A free account also gets 3 AI requests a day, plus 1 saved pack a day from a scan or pasted text. Mint Pro is an optional subscription with a much higher daily AI limit."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Mint use spaced repetition?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. A word you’ve learned comes back with growing gaps: 1, 3, 7, 16 and 35 days. If you forget it, the gaps start again from one day."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need an account?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. You can use ready-made packs, your own packs, widgets and flashcards without one. The AI features, including scanning, need a free account through Sign in with Apple. Mint asks Apple for no name and no email address."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Mint work offline?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Packs you already have are stored on your iPhone, so you can study them without a connection. Making packs with AI and downloading ready-made packs need the internet."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens to my data?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Mint has no ads, no analytics and no tracking. Your packs and progress stay on your iPhone. When you use AI, your request, and sometimes words you already have, go to Mint’s server and to DeepSeek, an AI provider. Mint asks your permission first."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a Mint app for Android or iPad?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Mint is made for iPhone and needs iOS 17 or later. There’s no Android version and no separate iPad version."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is this the Mint budgeting app?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. This Mint is a vocabulary app by SEEM. Its full name on the App Store is Mint: AI Vocabulary Builder."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 <style>
-:root{--bg:#fbfbf9;--fg:#1c1f1d;--muted:#5d6661;--accent:#1f7a55;--line:#e3e6e2}
-@media (prefers-color-scheme:dark){:root{--bg:#121513;--fg:#eef1ee;--muted:#a3ada7;--accent:#6fd3a5;--line:#2a302c}}
+:root{--mint:#3eb489;--on-mint:#08231a;--deep:#0f3d2e;--on-deep:#eaf7f1;--soft:#bfe5d5;--bg:#ffffff;--ink:#12201a;--muted:#51625a;--line:#d5e0da;--link:#17694c}
+@media (prefers-color-scheme:dark){:root{--mint:#1f7d5c;--on-mint:#ffffff;--deep:#0b2a20;--on-deep:#e4f3ec;--soft:#a9d8c5;--bg:#0c1411;--ink:#edf4f0;--muted:#a5b5ad;--line:#26352e;--link:#74d3ae}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-main{max-width:680px;margin:0 auto;padding:56px 20px 72px}
-h1{font-size:2rem;line-height:1.2;margin:0 0 8px}
-h2{font-size:1.15rem;margin:36px 0 6px}
-p{margin:0 0 14px;white-space:pre-line}
-.muted{color:var(--muted)}
-a{color:var(--accent)}
-footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-size:.9rem}
-ul{padding-left:1.2em;margin:0 0 14px}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;overflow-x:hidden}
+.w{max-width:1160px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.1;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:40px;font-weight:800}
+h2{font-size:32px;font-weight:800;margin-bottom:14px}
+h3{font-size:19px;font-weight:700;line-height:1.3;letter-spacing:-.01em;margin-bottom:6px}
+p{margin:0 0 14px;max-width:62ch}
+a{color:var(--link)}
+a:focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:6px}
+img{display:block;max-width:100%;height:auto}
+section{padding:56px 0}
+.word{font-family:ui-serif,"New York",Georgia,"Times New Roman",serif;font-weight:700;letter-spacing:-.01em}
+.btn{display:inline-block;background:#08231a;color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:14px;line-height:1.25}
+.small{font-size:15px}
+header{background:var(--mint);color:var(--on-mint);padding:14px 0}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:16px}
+header a{color:inherit;text-decoration:none;font-weight:600}
+.brand{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:800}
+.brand img{border-radius:9px;width:38px;height:38px}
+nav{display:none}
+.hero{background:var(--mint);color:var(--on-mint);padding:24px 0 0;overflow:hidden}
+.hero p{font-size:19px;line-height:1.5}
+.hero .small{font-size:15px;margin-top:12px}
+.stage{position:relative;margin:26px auto 0;max-width:440px;height:430px}
+.phone{position:absolute;left:50%;top:0;width:296px;margin-left:-148px;height:620px;border-radius:50px;background:#0a0f0d;padding:9px;box-shadow:0 0 0 1px #2c3833,0 26px 50px rgba(4,30,20,.4)}
+.lock{position:relative;height:100%;border-radius:42px;overflow:hidden;color:#fff;text-align:center;background:#14513c}
+.lock svg{position:absolute;left:0;top:0;width:100%;height:100%}
+.lock div{position:relative}
+.island{width:84px;height:24px;border-radius:14px;background:#060908;margin:12px auto 18px}
+.inline{font-size:14px;font-weight:600}
+.time{font-size:78px;line-height:1;font-weight:700;letter-spacing:-.03em;margin:2px 0 14px}
+.wid{display:flex;justify-content:center;align-items:center;gap:16px;padding:0 16px}
+.rect{text-align:left;line-height:1.25;font-size:14px}
+.rect .word{display:block;font-size:21px}
+.circ{width:62px;height:62px;border-radius:50%;background:rgba(255,255,255,.2);font-size:9px;font-weight:700;line-height:1.1;padding-top:12px}
+.circ b{display:block;font-size:23px}
+.home{position:absolute;left:0;right:0;bottom:26px;margin:0 auto;width:350px;max-width:100%;background:#fff;color:#0b0f0d;border-radius:26px;padding:18px 20px;box-shadow:0 16px 34px rgba(4,30,20,.34)}
+.home .word{font-size:36px;line-height:1.1}
+.home i{display:block;font:13px ui-monospace,Menlo,Consolas,monospace;color:#66716b;margin:3px 0}
+.home b{display:block;font-size:18px;color:#3b4540}
+.home span{display:block;font-size:13px;color:#59645e;margin-top:10px}
+.cols{display:grid;gap:30px}
+.steps{margin:0;padding-left:1.3em}
+.steps li{margin-bottom:8px}
+.pic{width:270px;max-width:100%;margin:0 auto;border-radius:30px;overflow:hidden;box-shadow:0 14px 36px rgba(6,40,28,.22),0 0 0 1px rgba(6,40,28,.1)}
+.deep{background:var(--deep);color:var(--on-deep)}
+.pair{display:flex;align-items:flex-start;gap:16px;justify-content:center}
+.pair .pic{flex:1 1 0;width:auto;max-width:260px;border-radius:22px;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:18px 0 0;padding:0}
+.chips li{border:1px solid var(--line);border-radius:20px;padding:6px 14px;font-size:15px;font-weight:600}
+.gaps{display:flex;align-items:flex-end;gap:10px;list-style:none;margin:20px 0 0;padding:0;max-width:560px}
+.gaps li{flex:1 1 0;text-align:center;font-size:14px;color:var(--muted)}
+.gaps b{display:block;font-size:22px;color:var(--ink);line-height:1.2}
+.gaps i{display:block;background:var(--mint);border-radius:8px 8px 0 0;margin-bottom:8px}
+.langs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;list-style:none;margin:22px 0;padding:0}
+.langs li{border-top:1px solid var(--line);padding:12px 0;font-size:15px;color:var(--muted)}
+.langs b{display:block;font-size:22px;line-height:1.25;color:var(--ink)}
+.plans{display:grid;gap:16px;margin-top:22px}
+.plan{border-radius:22px;padding:24px;border:1px solid var(--line)}
+.plan.pro{background:var(--mint);color:var(--on-mint);border-color:var(--mint)}
+.plan h3{font-size:24px}
+.plan ul{margin:12px 0 0;padding-left:1.2em}
+.plan li{margin-bottom:7px}
+.qa{display:grid;gap:26px;margin-top:26px}
+.qa p{margin:0;color:var(--muted)}
+.end{background:var(--mint);color:var(--on-mint);text-align:center}
+.end p{margin:0 auto 20px}
+footer{padding:28px 0;font-size:15px;color:var(--muted)}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 22px}
+/*WIDE*/
+@media (min-width:860px){
+h1{font-size:56px}
+h2{font-size:42px}
+section{padding:84px 0}
+nav{display:flex;gap:26px;white-space:nowrap}
+.hero{padding-top:30px}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.stage{height:560px;margin-top:0;width:100%}
+.phone{width:320px;margin-left:-160px;height:680px}
+.home{bottom:44px}
+.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
+.three{grid-template-columns:repeat(3,minmax(0,1fr));gap:44px}
+.langs{grid-template-columns:repeat(4,minmax(0,1fr))}
+.plans{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.qa{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px 64px}
+}
+/*END*/
 </style>
 </head>
 <body>
-<main>
-<h1>Mint</h1>
-<p class="muted">A vocabulary app for iPhone.</p>
-<p>Mint helps you learn words in a new language a few at a time. You study from packs of words and example sentences, keep track of what you know, and can put a word on your Home Screen with a widget.</p>
-<ul>
-<li>Ready-made packs to start from, or packs built around your own goal.</li>
-<li>Your vocabulary list, progress and settings stay on your device.</li>
-<li>An account is optional and is used only for the AI features.</li>
-<li>No advertising and no analytics.</li>
+<header><div class="w">
+<a class="brand" href="#top"><img src="img/icon-180.png" width="38" height="38" alt=""> Mint</a>
+<nav aria-label="Page sections"><a href="#widgets">Widgets</a><a href="#packs">AI packs</a><a href="#scan">Scan</a><a href="#languages">Languages</a><a href="#price">Price</a><a href="#questions">Questions</a></nav>
+</div></header>
+<main id="top">
+<div class="hero"><div class="w">
+<div>
+<h1>Learn new words on your iPhone Lock Screen</h1>
+<p style="margin-top:16px">Mint is a vocabulary app for iPhone. It puts words on your Lock Screen and Home Screen, makes word packs on any topic with AI, and turns a page you scan or paste into flashcards.</p>
+<a class="btn" href="https://apps.apple.com/app/id6844423672">Get Mint on the App Store</a>
+<p class="small">Free to download. iPhone with iOS 17 or later. 14 languages, no ads.</p>
+</div>
+<div class="stage" role="img" aria-label="Illustration: an iPhone Lock Screen with the Spanish word contratar and its meaning, to hire, to employ, and the same word in a Home Screen widget with an example sentence">
+<div class="phone"><div class="lock">
+<svg viewBox="0 0 280 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e4634"/><stop offset="1" stop-color="#2f9a73"/></linearGradient></defs><rect width="280" height="600" fill="url(#g)"/><path d="M-40 420C20 300 130 260 250 270 240 390 130 470-40 420Z" fill="#1c6b4e"/><path d="M-40 420C60 370 150 320 250 270" stroke="#3a9a75" stroke-width="3" fill="none"/><path d="M320 560C250 420 150 390 40 420 70 540 190 600 320 560Z" fill="#268260"/><path d="M320 560C230 500 140 450 40 420" stroke="#5cc29c" stroke-width="3" fill="none"/></svg>
+<div class="island"></div>
+<div class="inline">contratar · to hire, to employ</div>
+<div class="time">9:41</div>
+<div class="wid"><div class="rect"><span class="word">contratar</span>to hire, to employ</div><div class="circ"><b>7</b>DAYS</div></div>
+</div></div>
+<div class="home"><div class="word">contratar</div><i>/kon.tɾaˈtaɾ/</i><b>to hire, to employ</b><span>La empresa quiere contratar a dos personas más.</span></div>
+</div>
+</div></div>
+
+<section id="widgets"><div class="w">
+<h2>Words where you already look</h2>
+<p>You check your phone many times a day. Mint shows a word each time, so practice doesn’t depend on opening an app.</p>
+<div class="cols three" style="margin-top:28px">
+<div><h3>Lock Screen widgets</h3><p>A word with its translation under the clock, one line above the clock, or a round widget with your streak.</p></div>
+<div><h3>Home Screen widgets</h3><p>Three sizes, each with the translation and a button for the next word. The medium and large ones add an example sentence and a button to save the word.</p></div>
+<div><h3>At your pace</h3><p>Choose how often the word changes: every 15 or 30 minutes, every 1, 3 or 6 hours, or once a day. Tap the word to open its card.</p></div>
+</div>
+</div></section>
+
+<section id="packs" style="padding-top:0"><div class="w cols two">
+<div>
+<h2>AI word packs on any topic</h2>
+<p>Football, cooking, a job interview. Tell Mint the topic and AI builds a pack of words for your level, from A1 to C2, each with a translation and an example sentence.</p>
+<p>You can add your own words to a pack, or ask AI for more. Words from your packs then turn up in your widgets.</p>
+<ul class="chips" aria-label="Topics Mint suggests"><li>Job Interview</li><li>Small Talk</li><li>Airport &amp; Flights</li><li>Ordering Food</li><li>Renting a Flat</li><li>Idioms &amp; Slang</li><li>Your own topic</li></ul>
+</div>
+<div class="pic"><img src="img/packs.webp" width="600" height="1229" alt="The Packs screen in Mint, with suggested topics, packs made by AI and the person’s own packs" loading="lazy"></div>
+</div></section>
+
+<section id="scan" class="deep"><div class="w cols two">
+<div>
+<h2>Turn a page into flashcards</h2>
+<p>Point your camera at a book, a menu or your homework, choose a photo, or paste text. Tap the words you want, or let Mint pick useful ones for your level.</p>
+<p>Every word gets a translation and the sentence it came from, so you remember it in context.</p>
+<p>The photo stays on your iPhone. Only the text is sent to make your pack.</p>
+</div>
+<div class="pair">
+<div class="pic"><img src="img/scan-page.webp" width="600" height="1229" alt="A scanned Spanish page in Mint, with the chosen words highlighted and suggested words underlined" loading="lazy"></div>
+<div class="pic"><img src="img/scan-review.webp" width="600" height="1229" alt="The list of words Mint found on the page, each with an English translation and its sentence" loading="lazy"></div>
+</div>
+</div></section>
+
+<section id="learn"><div class="w cols two">
+<div>
+<h2>Reviews that come back in time</h2>
+<p>Swipe through flashcards, hear the word and mark what you know. A learned word returns for review after longer and longer gaps. Forget it, and it starts again.</p>
+<ul class="gaps" aria-label="Gaps between reviews"><li><i style="height:10px"></i><b>1</b>day</li><li><i style="height:22px"></i><b>3</b>days</li><li><i style="height:42px"></i><b>7</b>days</li><li><i style="height:78px"></i><b>16</b>days</li><li><i style="height:140px"></i><b>35</b>days</li></ul>
+<p style="margin-top:20px">A daily streak and optional reminders help you keep going.</p>
+</div>
+<div class="pic"><img src="img/card.webp" width="600" height="1229" alt="A Mint flashcard with the Spanish word contratar and its pronunciation" loading="lazy"></div>
+</div></section>
+
+<section id="languages" style="padding-top:0"><div class="w">
+<h2>14 languages to learn</h2>
+<p>Pick the language you speak and the one you’re learning. Each language has two ready-made packs, one for everyday words and one for travel. The app itself is available in all 14 too.</p>
+<ul class="langs">
+<li><b lang="ar">العربية</b>Arabic</li><li><b lang="zh-Hans">中文</b>Chinese (Simplified)</li><li><b>English</b>English</li><li><b lang="fr">Français</b>French</li><li><b lang="de">Deutsch</b>German</li><li><b lang="it">Italiano</b>Italian</li><li><b lang="ja">日本語</b>Japanese</li><li><b lang="ko">한국어</b>Korean</li><li><b lang="pt">Português</b>Portuguese</li><li><b lang="ru">Русский</b>Russian</li><li><b lang="es">Español</b>Spanish</li><li><b lang="tg">Тоҷикӣ</b>Tajik</li><li><b lang="tr">Türkçe</b>Turkish</li><li><b lang="uz">Oʻzbekcha</b>Uzbek</li>
 </ul>
-<footer class="muted"><a href="privacy/">Privacy Policy</a></footer>
+<p class="small">Packs from a scan or pasted text aren’t available yet if you’re learning Tajik or Uzbek. iOS has no voice for these two languages either.</p>
+</div></section>
+
+<section id="price" style="padding-top:0"><div class="w">
+<h2>What’s free and what’s Pro</h2>
+<div class="plans">
+<div class="plan"><h3>Free</h3><ul><li>Ready-made packs and packs of your own words</li><li>Lock Screen and Home Screen widgets</li><li>Flashcards, reviews, streak and reminders</li><li>With a free account: 3 AI requests a day, plus 1 saved pack a day from a scan or pasted text</li></ul></div>
+<div class="plan pro"><h3>Mint Pro</h3><ul><li>Everything in Free</li><li>A much higher daily AI limit, scans included</li><li>$1.99 a month or $19.99 a year in the US. Prices differ by country</li><li>Renews automatically. Cancel in your App Store account settings</li></ul></div>
+</div>
+</div></section>
+
+<section id="questions" style="padding-top:0"><div class="w">
+<h2>Questions and answers</h2>
+<div class="qa">
+<div><h3>Is there an iPhone app that shows new words on the Lock Screen?</h3><p>Yes, Mint does. Its Lock Screen widget shows a word you’re learning with its translation and changes it on the schedule you choose, from every 15 minutes to once a day.</p></div>
+<div><h3>How do I add a vocabulary widget to my iPhone Lock Screen?</h3><p>Install Mint and choose your languages. Then touch and hold the Lock Screen until Customize appears, tap the widget area below or above the time, choose Mint and tap Done.</p></div>
+<div><h3>Can I make flashcards from a photo or a page of a book?</h3><p>Yes. In Packs, choose Scan a Page, or pick a photo. Tap the words you want, or let Mint choose useful ones for your level. Each card gets a translation and the sentence from your page.</p></div>
+<div><h3>Can AI make a vocabulary list on a topic I choose?</h3><p>Yes. Type any topic, such as football or a job interview, and Mint makes a pack of words for it at your level, with translations and example sentences.</p></div>
+<div><h3>Which languages can I learn with Mint?</h3><p>Arabic, Chinese, English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Tajik, Turkish and Uzbek.</p></div>
+<div><h3>Can I learn English with translations in Tajik or Uzbek?</h3><p>Yes. Choose Tajik or Uzbek as the language you speak and English as the one you’re learning. Scanning works for this too. It’s only unavailable when Tajik or Uzbek is the language you’re learning.</p></div>
+<div><h3>Is Mint free?</h3><p>Mint is free to download, and the widgets, flashcards, reviews and ready-made packs are free. A free account also gets 3 AI requests a day, plus 1 saved pack a day from a scan or pasted text. Mint Pro is an optional subscription with a much higher daily AI limit.</p></div>
+<div><h3>Does Mint use spaced repetition?</h3><p>Yes. A word you’ve learned comes back with growing gaps: 1, 3, 7, 16 and 35 days. If you forget it, the gaps start again from one day.</p></div>
+<div><h3>Do I need an account?</h3><p>No. You can use ready-made packs, your own packs, widgets and flashcards without one. The AI features, including scanning, need a free account through Sign in with Apple. Mint asks Apple for no name and no email address.</p></div>
+<div><h3>Does Mint work offline?</h3><p>Packs you already have are stored on your iPhone, so you can study them without a connection. Making packs with AI and downloading ready-made packs need the internet.</p></div>
+<div><h3>What happens to my data?</h3><p>Mint has no ads, no analytics and no tracking. Your packs and progress stay on your iPhone. When you use AI, your request, and sometimes words you already have, go to Mint’s server and to DeepSeek, an AI provider. Mint asks your permission first.</p></div>
+<div><h3>Is there a Mint app for Android or iPad?</h3><p>Mint is made for iPhone and needs iOS 17 or later. There’s no Android version and no separate iPad version.</p></div>
+<div><h3>Is this the Mint budgeting app?</h3><p>No. This Mint is a vocabulary app by SEEM. Its full name on the App Store is Mint: AI Vocabulary Builder.</p></div>
+</div>
+</div></section>
+
+<section class="end"><div class="w">
+<h2>Start with one word</h2>
+<p>Pick your languages and level, add the widget, and your next look at the phone is a word you’re learning.</p>
+<a class="btn" href="https://apps.apple.com/app/id6844423672">Get Mint on the App Store</a>
+</div></section>
 </main>
+<footer><div class="w"><span>© 2026 SEEM</span><a href="privacy/">Privacy Policy</a><a href="https://apps.apple.com/app/id6844423672">Mint: AI Vocabulary Builder on the App Store</a></div></footer>
 </body>
 </html>
