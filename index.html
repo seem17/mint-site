@@ -6,12 +6,17 @@
 <title>Mint: vocabulary app for iPhone with Lock Screen widgets and AI word packs</title>
 <meta name="description" content="Mint is a vocabulary app for iPhone. See new words on your Lock Screen, make AI word packs on any topic, and turn a scanned page or pasted text into flashcards. 14 languages, no ads.">
 <link rel="canonical" href="https://seem17.github.io/mint-site/">
+<link rel="alternate" hreflang="en" href="https://seem17.github.io/mint-site/">
+<link rel="alternate" hreflang="ru" href="https://seem17.github.io/mint-site/ru/">
+<link rel="alternate" hreflang="x-default" href="https://seem17.github.io/mint-site/">
 <meta name="apple-itunes-app" content="app-id=6844423672">
 <meta name="theme-color" content="#3eb489">
 <link rel="icon" type="image/png" sizes="48x48" href="img/icon-48.png">
 <link rel="apple-touch-icon" href="img/icon-180.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Mint">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ru_RU">
 <meta property="og:url" content="https://seem17.github.io/mint-site/">
 <meta property="og:title" content="Mint: learn words on your iPhone Lock Screen">
 <meta property="og:description" content="Lock Screen widgets, AI word packs on any topic, and flashcards from any page you scan. 14 languages.">
@@ -199,104 +204,13 @@
  ]
 }
 </script>
-<style>
-:root{--mint:#3eb489;--on-mint:#08231a;--deep:#0f3d2e;--on-deep:#eaf7f1;--soft:#bfe5d5;--bg:#ffffff;--ink:#12201a;--muted:#51625a;--line:#d5e0da;--link:#17694c}
-@media (prefers-color-scheme:dark){:root{--mint:#1f7d5c;--on-mint:#ffffff;--deep:#0b2a20;--on-deep:#e4f3ec;--soft:#a9d8c5;--bg:#0c1411;--ink:#edf4f0;--muted:#a5b5ad;--line:#26352e;--link:#74d3ae}}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;overflow-x:hidden}
-.w{max-width:1160px;margin:0 auto;padding:0 20px}
-h1,h2,h3{line-height:1.1;letter-spacing:-.02em;margin:0;text-wrap:balance}
-h1{font-size:40px;font-weight:800}
-h2{font-size:32px;font-weight:800;margin-bottom:14px}
-h3{font-size:19px;font-weight:700;line-height:1.3;letter-spacing:-.01em;margin-bottom:6px}
-p{margin:0 0 14px;max-width:62ch}
-a{color:var(--link)}
-a:focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:6px}
-img{display:block;max-width:100%;height:auto}
-section{padding:56px 0}
-.word{font-family:ui-serif,"New York",Georgia,"Times New Roman",serif;font-weight:700;letter-spacing:-.01em}
-.btn{display:inline-block;background:#08231a;color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:14px;line-height:1.25}
-.small{font-size:15px}
-header{background:var(--mint);color:var(--on-mint);padding:14px 0}
-header .w{display:flex;align-items:center;justify-content:space-between;gap:16px}
-header a{color:inherit;text-decoration:none;font-weight:600}
-.brand{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:800}
-.brand img{border-radius:9px;width:38px;height:38px}
-nav{display:none}
-.hero{background:var(--mint);color:var(--on-mint);padding:24px 0 0;overflow:hidden}
-.hero p{font-size:19px;line-height:1.5}
-.hero .small{font-size:15px;margin-top:12px}
-.stage{position:relative;margin:26px auto 0;max-width:440px;height:430px}
-.phone{position:absolute;left:50%;top:0;width:296px;margin-left:-148px;height:620px;border-radius:50px;background:#0a0f0d;padding:9px;box-shadow:0 0 0 1px #2c3833,0 26px 50px rgba(4,30,20,.4)}
-.lock{position:relative;height:100%;border-radius:42px;overflow:hidden;color:#fff;text-align:center;background:#14513c}
-.lock svg{position:absolute;left:0;top:0;width:100%;height:100%}
-.lock div{position:relative}
-.island{width:84px;height:24px;border-radius:14px;background:#060908;margin:12px auto 18px}
-.inline{font-size:14px;font-weight:600}
-.time{font-size:78px;line-height:1;font-weight:700;letter-spacing:-.03em;margin:2px 0 14px}
-.wid{display:flex;justify-content:center;align-items:center;gap:16px;padding:0 16px}
-.rect{text-align:left;line-height:1.25;font-size:14px}
-.rect .word{display:block;font-size:21px}
-.circ{width:62px;height:62px;border-radius:50%;background:rgba(255,255,255,.2);font-size:9px;font-weight:700;line-height:1.1;padding-top:12px}
-.circ b{display:block;font-size:23px}
-.home{position:absolute;left:0;right:0;bottom:26px;margin:0 auto;width:350px;max-width:100%;background:#fff;color:#0b0f0d;border-radius:26px;padding:18px 20px;box-shadow:0 16px 34px rgba(4,30,20,.34)}
-.home .word{font-size:36px;line-height:1.1}
-.home i{display:block;font:13px ui-monospace,Menlo,Consolas,monospace;color:#66716b;margin:3px 0}
-.home b{display:block;font-size:18px;color:#3b4540}
-.home span{display:block;font-size:13px;color:#59645e;margin-top:10px}
-.cols{display:grid;gap:30px}
-.steps{margin:0;padding-left:1.3em}
-.steps li{margin-bottom:8px}
-.pic{width:270px;max-width:100%;margin:0 auto;border-radius:30px;overflow:hidden;box-shadow:0 14px 36px rgba(6,40,28,.22),0 0 0 1px rgba(6,40,28,.1)}
-.deep{background:var(--deep);color:var(--on-deep)}
-.pair{display:flex;align-items:flex-start;gap:16px;justify-content:center}
-.pair .pic{flex:1 1 0;width:auto;max-width:260px;border-radius:22px;margin:0}
-.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:18px 0 0;padding:0}
-.chips li{border:1px solid var(--line);border-radius:20px;padding:6px 14px;font-size:15px;font-weight:600}
-.gaps{display:flex;align-items:flex-end;gap:10px;list-style:none;margin:20px 0 0;padding:0;max-width:560px}
-.gaps li{flex:1 1 0;text-align:center;font-size:14px;color:var(--muted)}
-.gaps b{display:block;font-size:22px;color:var(--ink);line-height:1.2}
-.gaps i{display:block;background:var(--mint);border-radius:8px 8px 0 0;margin-bottom:8px}
-.langs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;list-style:none;margin:22px 0;padding:0}
-.langs li{border-top:1px solid var(--line);padding:12px 0;font-size:15px;color:var(--muted)}
-.langs b{display:block;font-size:22px;line-height:1.25;color:var(--ink)}
-.plans{display:grid;gap:16px;margin-top:22px}
-.plan{border-radius:22px;padding:24px;border:1px solid var(--line)}
-.plan.pro{background:var(--mint);color:var(--on-mint);border-color:var(--mint)}
-.plan h3{font-size:24px}
-.plan ul{margin:12px 0 0;padding-left:1.2em}
-.plan li{margin-bottom:7px}
-.qa{display:grid;gap:26px;margin-top:26px}
-.qa p{margin:0;color:var(--muted)}
-.end{background:var(--mint);color:var(--on-mint);text-align:center}
-.end p{margin:0 auto 20px}
-footer{padding:28px 0;font-size:15px;color:var(--muted)}
-footer .w{display:flex;flex-wrap:wrap;gap:8px 22px}
-/*WIDE*/
-@media (min-width:860px){
-h1{font-size:56px}
-h2{font-size:42px}
-section{padding:84px 0}
-nav{display:flex;gap:26px;white-space:nowrap}
-.hero{padding-top:30px}
-.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
-.stage{height:560px;margin-top:0;width:100%}
-.phone{width:320px;margin-left:-160px;height:680px}
-.home{bottom:44px}
-.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
-.three{grid-template-columns:repeat(3,minmax(0,1fr));gap:44px}
-.langs{grid-template-columns:repeat(4,minmax(0,1fr))}
-.plans{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-.qa{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px 64px}
-}
-/*END*/
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header><div class="w">
 <a class="brand" href="#top"><img src="img/icon-180.png" width="38" height="38" alt=""> Mint</a>
 <nav aria-label="Page sections"><a href="#widgets">Widgets</a><a href="#packs">AI packs</a><a href="#scan">Scan</a><a href="#languages">Languages</a><a href="#price">Price</a><a href="#questions">Questions</a></nav>
+<a class="lang" href="ru/" hreflang="ru" lang="ru">Русский</a>
 </div></header>
 <main id="top">
 <div class="hero"><div class="w">
